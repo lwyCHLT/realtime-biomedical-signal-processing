@@ -1,0 +1,14 @@
+{
+  "peak": 8,
+  "missing": 0,
+  "processed": 20000,
+  "resets": 0,
+  "block_ms": 50.0,
+  "filter_p95_ms": 0.20022649985094162,
+  "wait_p95_ms": 1.6461314500361361,
+  "ring_samples": 0,
+  "fs": 160,
+  "channels": 64,
+  "source_sha256": "3d161f88e1c00632585287d2ce584c2bc0f08862438eb255ea8723e00fac693d",
+  "max_error_V": 0.0
+}
